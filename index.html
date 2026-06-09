@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MindBridge — Software-first assistive technology that reads micro-movements and translates them into digital commands for prosthetics, robotics, and beyond." />
+  <title>MindBridge — Nuance in Motion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <svg class="loader-mark" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+        <path d="M40 4 L76 22 V58 L40 76 L4 58 V22 Z" stroke="currentColor" stroke-width="1.5" class="loader-hex"/>
+        <circle cx="40" cy="40" r="8" fill="currentColor" class="loader-core"/>
+      </svg>
+      <span class="loader-text">MindBridge</span>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <a href="#" class="logo">
+      <span class="logo-icon" aria-hidden="true"></span>
+      <span class="logo-word">MindBridge</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#technology">Technology</a>
+      <a href="#experience">Experience</a>
+      <a href="#impact">Impact</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta magnetic">Request Access</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#technology">Technology</a>
+    <a href="#experience">Experience</a>
+    <a href="#impact">Impact</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">Software-first assistive technology</p>
+        <h1 class="hero-title">
+          <span class="line reveal"><span>Where micro-motion</span></span>
+          <span class="line reveal"><span>becomes <em>command.</em></span></span>
+        </h1>
+        <p class="hero-sub reveal">
+          MindBridge detects the subtlest pressure variations across the wrist—translating human nuance into digital control for prosthetics, robotics, and assistive systems worldwide.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#experience" class="btn btn-primary magnetic">Explore the platform</a>
+          <a href="#technology" class="btn btn-ghost magnetic">How it works</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-num" data-count="4.2">0</span><span class="stat-suffix">M+</span>
+            <span class="stat-label">Americans with reduced mobility</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-count="99.2">0</span><span class="stat-suffix">%</span>
+            <span class="stat-label">Signal fidelity in lab trials</span>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="problem" id="problem">
+      <div class="container">
+        <div class="problem-grid">
+          <div class="problem-copy">
+            <p class="section-tag reveal">The challenge</p>
+            <h2 class="section-title reveal">Millions move less.<br />Technology should notice <em>more.</em></h2>
+            <p class="section-body reveal">
+              Neurological conditions—from Multiple Sclerosis to broader mobility impairment—shrink the range of motion most devices were built to detect. MindBridge was engineered for the signals others miss: micro-actions, static interference, and the quiet language of limited ROM.
+            </p>
+          </div>
+          <div class="problem-cards">
+            <article class="glass-card reveal" data-tilt>
+              <span class="card-num">01</span>
+              <h3>Reduced range of motion</h3>
+              <p>Conventional interfaces demand gestures many users can no longer perform. We listen at the threshold of movement.</p>
+            </article>
+            <article class="glass-card reveal" data-tilt>
+              <span class="card-num">02</span>
+              <h3>Neurological complexity</h3>
+              <p>Conditions are rising globally. Assistive tech must scale in capability—not only in price.</p>
+            </article>
+            <article class="glass-card reveal" data-tilt>
+              <span class="card-num">03</span>
+              <h3>Cost at an all-time high</h3>
+              <p>Treatment and devices strain families. Universal compatibility is our answer to affordability.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="model-section" id="experience">
+      <div class="model-sticky">
+        <div class="model-layout">
+          <div class="model-canvas-wrap">
+            <canvas id="modelCanvas" aria-label="Interactive 3D visualization of the MindBridge wristband"></canvas>
+            <div class="model-progress">
+              <div class="model-progress-fill"></div>
+            </div>
+          </div>
+          <div class="model-copy">
+            <div class="model-step active" data-step="0">
+              <p class="step-label">Layer 01</p>
+              <h2>Wristband sensing</h2>
+              <p>Precision pressure arrays capture micro-variations across the appendage—mapping intent before full motion occurs.</p>
+            </div>
+            <div class="model-step" data-step="1">
+              <p class="step-label">Layer 02</p>
+              <h2>Prosperity engine</h2>
+              <p>Our translation layer converts analog pressure into digital commands—parsed through an expansive command library in real time.</p>
+            </div>
+            <div class="model-step" data-step="2">
+              <p class="step-label">Layer 03</p>
+              <h2>Adaptive filtering</h2>
+              <p>Static inputs and environmental noise are recognized and rejected—only the user's authentic motion drives output.</p>
+            </div>
+            <div class="model-step" data-step="3">
+              <p class="step-label">Layer 04</p>
+              <h2>Universal output</h2>
+              <p>Seamless integration with prosthetics, robotic appendages, and internal assistive devices—one bridge, infinite endpoints.</p>
+            </div>
+          </div>
+        </div>
+        <div class="model-scroll-spacer"></div>
+      </div>
+    </section>
+
+    <section class="technology" id="technology">
+      <div class="container">
+        <p class="section-tag reveal">Core technology</p>
+        <h2 class="section-title reveal">Built for nuance.<br />Calibrated for <em>MS.</em></h2>
+        <div class="tech-bento">
+          <article class="bento bento-large reveal">
+            <div class="bento-glow"></div>
+            <h3>Micro-action detection</h3>
+            <p>MindBridge isolates subtle micro-actions within a limited ROM—turning the smallest intentional pressure shift into reliable, repeatable control signals.</p>
+            <div class="wave-viz" aria-hidden="true">
+              <svg viewBox="0 0 400 80" preserveAspectRatio="none">
+                <path class="wave-path" d="M0,40 Q50,10 100,40 T200,40 T300,40 T400,40" fill="none" stroke="url(#waveGrad)" stroke-width="2"/>
+                <defs>
+                  <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#00d4aa"/>
+                    <stop offset="100%" stop-color="#4d9fff"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </article>
+          <article class="bento reveal">
+            <h3>MS-specific programs</h3>
+            <p>Dedicated signal profiles for Multiple Sclerosis—mapping pressure patterns to warranted motion across our command taxonomy.</p>
+          </article>
+          <article class="bento reveal">
+            <h3>Noise rejection</h3>
+            <p>Intelligent differentiation between user intent and external static stimuli—continuous self-adjustment in the field.</p>
+          </article>
+          <article class="bento reveal">
+            <h3>Software-first</h3>
+            <p>Firmware-agnostic architecture. Update capabilities without replacing hardware—future-proof by design.</p>
+          </article>
+          <article class="bento bento-wide reveal">
+            <h3>Universal compatibility</h3>
+            <p>One wristband ecosystem integrates with prosthetics, exoskeletons, robotic limbs, and implantable facilitators—scalable implementation across clinics and continents.</p>
+            <ul class="compat-list">
+              <li>Prosthetics</li>
+              <li>Robotic appendages</li>
+              <li>Internal movement devices</li>
+              <li>Custom AT endpoints</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pipeline">
+      <div class="pipeline-header container">
+        <p class="section-tag reveal">Signal pipeline</p>
+        <h2 class="section-title reveal">From pressure to <em>motion.</em></h2>
+      </div>
+      <div class="pipeline-track">
+        <div class="pipeline-inner">
+          <div class="pipeline-card">
+            <span class="pipe-icon">◉</span>
+            <h4>Capture</h4>
+            <p>Multi-point pressure on wristband</p>
+          </div>
+          <div class="pipeline-card">
+            <span class="pipe-icon">◎</span>
+            <h4>Parse</h4>
+            <p>Command library matching</p>
+          </div>
+          <div class="pipeline-card">
+            <span class="pipe-icon">◇</span>
+            <h4>Filter</h4>
+            <p>User-only motion isolation</p>
+          </div>
+          <div class="pipeline-card">
+            <span class="pipe-icon">▣</span>
+            <h4>Translate</h4>
+            <p>Prosperity digital encoding</p>
+          </div>
+          <div class="pipeline-card">
+            <span class="pipe-icon">⬡</span>
+            <h4>Execute</h4>
+            <p>Assistive device actuation</p>
+          </div>
+          <div class="pipeline-card">
+            <span class="pipe-icon">◉</span>
+            <h4>Capture</h4>
+            <p>Multi-point pressure on wristband</p>
+          </div>
+          <div class="pipeline-card">
+            <span class="pipe-icon">◎</span>
+            <h4>Parse</h4>
+            <p>Command library matching</p>
+          </div>
+          <div class="pipeline-card">
+            <span class="pipe-icon">◇</span>
+            <h4>Filter</h4>
+            <p>User-only motion isolation</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact" id="impact">
+      <div class="container">
+        <div class="impact-grid">
+          <div class="impact-copy">
+            <p class="section-tag reveal">Global impact</p>
+            <h2 class="section-title reveal">Authority through <em>access.</em></h2>
+            <p class="section-body reveal">
+              Neurological conditions are accelerating worldwide. MindBridge combats cost barriers with scalable, software-driven integration—ensuring assistive technology reaches the individuals who need it, not only those who can afford peak pricing.
+            </p>
+            <ul class="impact-list reveal">
+              <li>Seamless clinical &amp; home deployment</li>
+              <li>Hardware-agnostic software updates</li>
+              <li>Designed for long-term neurological care pathways</li>
+            </ul>
+          </div>
+          <div class="impact-metrics">
+            <div class="metric-ring reveal">
+              <svg viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="52" class="ring-bg"/>
+                <circle cx="60" cy="60" r="52" class="ring-fill" style="--pct: 87"/>
+              </svg>
+              <span class="metric-value">87%</span>
+              <span class="metric-label">Integration time reduction</span>
+            </div>
+            <div class="metric-ring reveal">
+              <svg viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="52" class="ring-bg"/>
+                <circle cx="60" cy="60" r="52" class="ring-fill" style="--pct: 64"/>
+              </svg>
+              <span class="metric-value">64%</span>
+              <span class="metric-label">Lower total cost of ownership</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>MindBridge</span><span>Micro-motion</span><span>Assistive innovation</span><span>MS-calibrated</span>
+          <span>Universal compatibility</span><span>Prosperity technology</span><span>Software-first</span>
+          <span>MindBridge</span><span>Micro-motion</span><span>Assistive innovation</span><span>MS-calibrated</span>
+          <span>Universal compatibility</span><span>Prosperity technology</span><span>Software-first</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="container">
+        <div class="cta-box reveal">
+          <p class="section-tag">Partner with MindBridge</p>
+          <h2 class="cta-title">Bridge the gap between <em>intent</em> and action.</h2>
+          <p class="cta-sub">Join clinicians, researchers, and assistive technology leaders deploying the next generation of motion intelligence.</p>
+          <form class="cta-form" id="ctaForm">
+            <input type="email" placeholder="Work email" required aria-label="Work email" />
+            <button type="submit" class="btn btn-primary magnetic">Request early access</button>
+          </form>
+          <p class="cta-note">For clinical trials, enterprise integration, and MS program enrollment.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon" aria-hidden="true"></span>
+        <span class="logo-word">MindBridge</span>
+      </a>
+      <p class="footer-tagline">Nuance in motion. Dignity in control.</p>
+      <p class="footer-copy">&copy; 2026 MindBridge Technologies. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
